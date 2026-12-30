@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Marwan Sakas — computer science researcher, software engineer and teaching assistant. Explore my research, engineering projects and experience."
+    />
+    <meta
+      property="og:title"
+      content="Marwan Sakas — Research & Software Engineering"
+    />
+    <meta
+      property="og:description"
+      content="Selected work in computer vision, algorithms, software systems and education."
+    />
+    <title>Marwan Sakas — Research & Engineering</title>
+    <link rel="canonical" href="https://marwansakas.github.io/" />
+    <meta property="og:url" content="https://marwansakas.github.io/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        if (localStorage.getItem("portfolio-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (error) {
+        // The page can still use its default theme if storage is unavailable.
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <script defer src="script.js?v=2"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="site-header" id="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="wordmark" href="#top" aria-label="Marwan Sakas, home"
+          >ms<span>.</span></a
+        >
+        <div class="nav-links" id="nav-links">
+          <a href="#research">Research</a>
+          <a href="#work">Projects</a>
+          <a href="#journey">Experience</a>
+          <a href="#contact" class="nav-contact"
+            >Get in touch <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="nav-controls">
+          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+            <span class="theme-icon" aria-hidden="true">☾</span>
+            <span class="theme-label" aria-hidden="true">Dark</span>
+          </button>
+          <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" type="button">
+            <span></span><span></span><span class="sr-only">Toggle navigation</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-inner shell">
+          <div class="hero-copy">
+            <div class="hero-kicker mono hero-enter">
+              <span class="status-dot"></span> Computer science · BGU
+            </div>
+            <h1 id="hero-title" class="hero-title">
+              <span><span>Marwan</span></span
+              ><span
+                ><span>Sakas<span class="accent">.</span></span></span
+              >
+            </h1>
+            <p class="hero-role hero-enter">
+              Software engineering.<br />Research. Education.
+            </p>
+            <p class="hero-description hero-enter">
+              M.Sc. computer science student exploring Arabic handwriting
+              recognition and building software that makes complex ideas useful.
+            </p>
+            <div class="hero-actions hero-enter">
+              <a class="button button-primary" href="#work"
+                >Explore my work <span aria-hidden="true">↘</span></a
+              >
+              <a
+                class="text-link light-link"
+                href="https://github.com/marwansakas"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-grid"></div>
+            <div class="visual-corner corner-top-left"></div>
+            <div class="visual-corner corner-bottom-right"></div>
+            <canvas id="network" class="network-canvas"></canvas>
+            <div class="visual-caption mono">
+              <span>3D / GRAPH TOPOLOGY</span
+              ><span>Interactive network <b>↗</b></span>
+            </div>
+            <div class="visual-index mono">PARAMETRIC<br /><span>MESH</span></div>
+          </div>
+        </div>
+        <div class="hero-footer shell hero-enter">
+          <div>
+            <span class="mono hero-meta-label">Based in</span
+            ><span>Israel</span>
+          </div>
+          <div>
+            <span class="mono hero-meta-label">Current focus</span
+            ><span>Computer vision & OCR</span>
+          </div>
+          <a href="#research" class="scroll-link mono"
+            ><span class="scroll-stem" aria-hidden="true"></span> Scroll to
+            explore</a
+          >
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="shell">
+          <div class="section-label reveal">
+            <span class="section-mark"></span> Research
+          </div>
+          <div class="section-intro research-intro reveal">
+            <h2>
+              Making handwriting<br />machine-readable<span class="period"
+                >.</span
+              >
+            </h2>
+            <p>
+              My master's research focuses on recognizing Arabic handwritten
+              text produced by elementary-school students. It's a practical
+              computer vision challenge at the intersection of language,
+              learning and machine intelligence.
+            </p>
+          </div>
+          <div class="research-feature reveal">
+            <div
+              class="research-diagram"
+              aria-label="Illustrative OCR pipeline: Arabic text, line segmentation, recognition, evaluation"
+            >
+              <div class="diagram-header mono">
+                <span><i></i> HTR PIPELINE</span><span>ILLUSTRATION</span>
+              </div>
+              <div class="document-visual">
+                <div class="document-sheet" lang="ar" dir="rtl">
+                  <span>اللغة العربية جميلة</span><span>نتعلم ونقرأ كل يوم</span
+                  ><span>العلم يفتح لنا الأبواب</span>
+                </div>
+                <div class="scanline" aria-hidden="true"></div>
+                <span class="corner-label mono">INPUT SAMPLE</span>
+              </div>
+              <div class="pipeline-connector" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="pipeline-stages mono">
+                <span>01 / Preprocess</span><span>02 / Recognize</span
+                ><span>03 / Evaluate</span>
+              </div>
+              <div class="diagram-footer mono">
+                <span>LINE-LEVEL OCR</span><span>PYTORCH / OPENCV / GPU</span>
+              </div>
+            </div>
+            <div class="research-story">
+              <span class="mono eyebrow">M.Sc. thesis · 2025 – present</span>
+              <h3>Arabic children's handwriting recognition</h3>
+              <p>
+                Developing a full line-level OCR workflow, from preprocessing
+                and line segmentation to neural recognition and quantitative
+                evaluation.
+              </p>
+              <ul class="detail-list">
+                <li>
+                  Benchmarking OCR models, including Chandra and Invizo, against
+                  held-out data.
+                </li>
+                <li>
+                  Fine-tuning and comparing recognition architectures with
+                  systematic error analysis.
+                </li>
+                <li>
+                  Building reproducible training and dataset workflows with
+                  Python, PyTorch, Linux and Slurm.
+                </li>
+              </ul>
+              <a
+                class="text-link"
+                href="https://github.com/marwansakas/chandra-ocr"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Explore research repository
+                <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <div class="research-details reveal">
+            <div>
+              <span class="mono meta-title">Research methods</span>
+              <p>Computer vision · Deep learning · OCR / HTR</p>
+            </div>
+            <div>
+              <span class="mono meta-title">Measured outcomes</span>
+              <p>Letter accuracy · Word accuracy · Exact-line accuracy</p>
+            </div>
+            <div>
+              <span class="mono meta-title">Environment</span>
+              <p>Python · PyTorch · OpenCV · HPC / Slurm</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="shell">
+          <div class="section-label reveal">
+            <span class="section-mark"></span> Selected work
+          </div>
+          <div class="section-intro reveal">
+            <h2>Software in practice<span class="period">.</span></h2>
+            <p>
+              From a student platform with real users to optimization experiments,
+              educational games and networking systems, these projects reflect the
+              problems I enjoy solving.
+            </p>
+          </div>
+
+          <article class="feature-project elysium reveal">
+            <div class="feature-art elysium-art">
+              <div class="elysium-orbit orbit-one"></div>
+              <div class="elysium-orbit orbit-two"></div>
+              <div class="elysium-orbit orbit-three"></div>
+              <span class="art-top mono"
+                ><span class="status-dot"></span> Product launch / 2026</span
+              >
+              <div class="elysium-name">
+                <span class="elysium-symbol" aria-hidden="true">✳</span
+                ><strong>Elysium<span>.</span></strong
+                ><span class="mono">University student platform</span>
+              </div>
+              <div class="elysium-metrics">
+                <div>
+                  <strong data-count="5">5</strong><span>Days to launch</span>
+                </div>
+                <div>
+                  <strong data-count="70" data-suffix="+">70+</strong
+                  ><span>Unique users</span>
+                </div>
+                <div>
+                  <strong data-count="320" data-suffix="+">320+</strong
+                  ><span>Initial usages</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-info feature-info">
+              <span class="eyebrow mono">Product engineering · 2026</span>
+              <h3>Elysium</h3>
+              <p>
+                Built and deployed an AI-assisted student platform in five days.
+                The initial launch reached 70+ unique users and 320+ usages,
+                demonstrating rapid development and real adoption.
+              </p>
+              <div class="tags">
+                <span>React</span><span>Vite</span><span>JavaScript</span
+                ><span>AI-assisted platform</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="project-grid">
+            <article class="project reveal">
+              <a
+                class="project-visual labyrinth-art"
+                href="https://github.com/marwansakas/PythonGame"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Python Labyrinth on GitHub"
+                ><img
+                  src="assets/labyrinth-boss.png"
+                  alt="Python Labyrinth gameplay showing a boss arena and a snake player character"
+                  width="1280"
+                  height="768"
+                  loading="lazy"
+                /><span class="image-label mono">GAMEPLAY / BOSS ARENA</span
+                ><span class="art-arrow" aria-hidden="true">↗</span></a
+              >
+              <div class="project-info">
+                <span class="eyebrow mono">Education technology · Python</span>
+                <h3>The Python Labyrinth</h3>
+                <p>
+                  An educational dungeon crawler where programming is how
+                  players explore rooms, defeat bugs, solve puzzles and unlock
+                  new abilities.
+                </p>
+                <div class="tags">
+                  <span>Python</span><span>Pygame</span><span>AST</span
+                  ><span>Automated testing</span>
+                </div>
+                <details class="project-details">
+                  <summary>
+                    Engineering highlights <span aria-hidden="true">+</span>
+                  </summary>
+                  <ul class="detail-list">
+                    <li>Data-driven stages and curriculum progression.</li>
+                    <li>
+                      AST-based syntax restrictions and hidden-test validation.
+                    </li>
+                    <li>
+                      Child-process code execution with timeouts and automated
+                      playability checks.
+                    </li>
+                  </ul>
+                </details>
+                <a
+                  class="text-link"
+                  href="https://github.com/marwansakas/PythonGame"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Source & documentation <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project reveal">
+              <a
+                class="project-visual fan-art"
+                href="https://github.com/marwansakas/Traveling_Fan"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Traveling Fan on GitHub"
+                ><img
+                  src="assets/fan-route.webp"
+                  width="600"
+                  height="348"
+                  alt="Traveling Fan application visualizing a route connecting World Cup stadiums across North America"
+                  loading="lazy"
+                /><span class="image-label mono">OPTIMIZED ROUTE / APP</span
+                ><span class="art-arrow" aria-hidden="true">↗</span></a
+              >
+              <div class="project-info">
+                <span class="eyebrow mono">Algorithms · Optimization</span>
+                <h3>Traveling Fan Optimizer</h3>
+                <p>
+                  A visual genetic algorithm tackling the challenge of
+                  optimizing travel across 2026 World Cup stadiums in the United
+                  States, Canada and Mexico.
+                </p>
+                <div class="tags">
+                  <span>Python</span><span>Genetic algorithms</span
+                  ><span>Pygame</span>
+                </div>
+                <details class="project-details">
+                  <summary>
+                    Engineering highlights <span aria-hidden="true">+</span>
+                  </summary>
+                  <ul class="detail-list">
+                    <li>Fitness-based selection, crossover and mutation.</li>
+                    <li>
+                      Experiments across generation counts, population sizes and
+                      mutation rates.
+                    </li>
+                    <li>
+                      Visualized route improvement and convergence behavior.
+                    </li>
+                  </ul>
+                </details>
+                <a
+                  class="text-link"
+                  href="https://github.com/marwansakas/Traveling_Fan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Source & experiments <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+
+          <div class="project-archive reveal" id="project-index">
+            <div class="archive-heading">
+              <h3>Engineering archive<span class="period">.</span></h3>
+              <a
+                class="text-link"
+                href="https://github.com/marwansakas?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                >All repositories on GitHub
+                <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter projects">
+              <button
+                type="button"
+                class="filter active"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All</button
+              ><button
+                type="button"
+                class="filter"
+                data-filter="systems"
+                aria-pressed="false"
+              >
+                Systems</button
+              ><button
+                type="button"
+                class="filter"
+                data-filter="web"
+                aria-pressed="false"
+              >
+                Web</button
+              ><button
+                type="button"
+                class="filter"
+                data-filter="games"
+                aria-pressed="false"
+              >
+                Interactive
+              </button>
+            </div>
+            <p class="sr-only" id="filter-status" aria-live="polite"></p>
+            <div class="archive-table" id="archive-table">
+              <article class="archive-row" data-categories="systems">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><rect x="2.5" y="3.5" width="19" height="14" rx="2"/><path d="M8 21h8m-4-3.5V21M10 12.5h7l-1.2-2V9a2.3 2.3 0 0 0-4.6 0v1.5zM13 14.5h1M6 7.5l2 2-2 2"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>Codex Distractor</h4>
+                    <span class="archive-tech mono">C# · Windows · .NET</span>
+                  </div>
+                </div>
+                <p>
+                  Windows plugin that manages a distraction window during agent
+                  tasks and delivers desktop or phone completion alerts.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/codex-distractor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Codex Distractor source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="systems">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="5" r="3"/><circle cx="4.5" cy="17.5" r="3"/><circle cx="19.5" cy="17.5" r="3"/><path d="m10.5 7.6-4.5 7.1m7.5-7.1 4.5 7.1m-10.5 2.8h9"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>Social Network</h4>
+                    <span class="archive-tech mono">Java · C++ · TCP</span>
+                  </div>
+                </div>
+                <p>
+                  Client-server messaging system with Thread-Per-Client and
+                  Reactor server architectures, and a C++ terminal client.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/Social-Network"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Social Network source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="systems">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M8 2v3m4-3v3m4-3v3M8 19v3m4-3v3m4-3v3M2 8h3m-3 4h3m-3 4h3m14-8h3m-3 4h3m-3 4h3"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>University Compute Resources</h4>
+                    <span class="archive-tech mono">Java · Microservices · JUnit</span>
+                  </div>
+                </div>
+                <p>
+                  Concurrent CPU/GPU model-training simulation using an event
+                  bus, microservices and message passing.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/Simulation-of-managing-the-university-compute-resource"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="University Compute Resources source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="web games">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><path d="M4 8a8.5 8.5 0 0 1 15-2l2 2m0-5v5h-5M20 16a8.5 8.5 0 0 1-15 2l-2-2m0 5v-5h5"/><rect x="9" y="7.5" width="6" height="9" rx="1"/><path d="M11 10.5h2m-2 3h2"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>InSync</h4>
+                    <span class="archive-tech mono">Node.js · Socket.IO · Express</span>
+                  </div>
+                </div>
+                <p>
+                  Real-time cooperative multiplayer game with room codes,
+                  synchronized player state and server-side game logic.
+                  <a
+                    href="https://insync-an9d.onrender.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live demo ↗</a
+                  >
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/InSync"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="InSync source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="web games">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><rect x="9" y="3" width="12" height="18" rx="2"/><path d="m6 4-2.6.8A2 2 0 0 0 2 7.3l4.3 13.1M15 7.8l2.8 3.7-2.8 3.7-2.8-3.7zM11.5 5.8h1.5m4 12.4h1.5"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>WildCards</h4>
+                    <span class="archive-tech mono">React · Vite · Socket.IO</span>
+                  </div>
+                </div>
+                <p>
+                  Browser card-game prototype focused on custom game rules, AI
+                  opponents and online-room interfaces.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/WildCards"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WildCards source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="systems">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="6" width="4" height="12" rx="1"/><rect x="17" y="6" width="4" height="12" rx="1"/><path d="M7 12h10M1 10v4m22-4v4"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>Fitness Studio Management</h4>
+                    <span class="archive-tech mono">C++ · OOP · CLI</span>
+                  </div>
+                </div>
+                <p>
+                  Object-oriented command-line studio simulation with trainers,
+                  customer strategies, action history and backup/restore.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/Fitness-Studio-Managment"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Fitness Studio Management source"
+                  >↗</a
+                >
+              </article>
+              <article class="archive-row" data-categories="games systems">
+                <div class="archive-identity">
+                  <span class="archive-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><path d="M8 2v20M16 2v20M2 8h20M2 16h20m-19-13 4 4m0-4L3 7m14 10 4 4m0-4-4 4"/><circle cx="12" cy="12" r="2.3"/></svg>
+                  </span>
+                  <div class="archive-name">
+                    <h4>Multiplayer Tic-Tac-Toe</h4>
+                    <span class="archive-tech mono">Python · Pygame · Sockets</span>
+                  </div>
+                </div>
+                <p>
+                  Desktop multiplayer prototype with a socket-based
+                  client-server architecture and synchronized game sessions.
+                </p>
+                <a
+                  class="archive-link"
+                  href="https://github.com/marwansakas/TicTacToe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Multiplayer Tic-Tac-Toe source"
+                  >↗</a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section journey-section" id="journey">
+        <div class="shell">
+          <div class="section-label reveal">
+            <span class="section-mark"></span> Experience
+          </div>
+          <div class="journey-layout">
+            <div class="journey-intro reveal">
+              <h2>My<br /> journey<span class="period">.</span></h2>
+              <p>
+                From the foundations of computer science to graduate research,
+                teaching and hands-on development.
+              </p>
+              <a
+                class="text-link"
+                href="https://www.linkedin.com/in/marwan-sakas-6457b6225/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View LinkedIn profile <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <ol
+              class="timeline"
+              aria-label="Education and professional timeline"
+            >
+              <li class="timeline-entry reveal">
+                <span class="timeline-dot"></span>
+                <div class="timeline-date mono">2026</div>
+                <div>
+                  <span class="timeline-type mono"
+                    >Product & project milestones</span
+                  >
+                  <h3>From idea to launch</h3>
+                  <p>
+                    Launched Elysium with real student adoption and published
+                    The Python Labyrinth, an educational game connecting
+                    programming and gameplay.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline-entry reveal">
+                <span class="timeline-dot current"></span>
+                <div class="timeline-date mono">OCT 2025 – PRESENT</div>
+                <div>
+                  <span class="timeline-type mono">Work experience</span>
+                  <h3>Teaching Assistant</h3>
+                  <span class="timeline-institution"
+                    >Ben-Gurion University of the Negev</span
+                  >
+                  <p>
+                    Teach Intro to Computer Science and Data Structures in
+                    weekly tutorials and labs, helping students reason about
+                    algorithms, debug code and analyze complexity.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline-entry reveal">
+                <span class="timeline-dot current"></span>
+                <div class="timeline-date mono">MAR 2025 – PRESENT</div>
+                <div>
+                  <span class="timeline-type mono"
+                    >Graduate education & research</span
+                  >
+                  <h3>M.Sc. Computer Science</h3>
+                  <span class="timeline-institution"
+                    >Ben-Gurion University of the Negev</span
+                  >
+                  <p>
+                    Researching line-level recognition of Arabic children's
+                    handwriting through OCR pipelines, neural models and
+                    experimental evaluation.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline-entry reveal">
+                <span class="timeline-dot"></span>
+                <div class="timeline-date mono">OCT 2020 – OCT 2024</div>
+                <div>
+                  <span class="timeline-type mono"
+                    >Undergraduate education</span
+                  >
+                  <h3>B.Sc. Computer Science</h3>
+                  <span class="timeline-institution"
+                    >Ben-Gurion University of the Negev</span
+                  >
+                  <p>
+                    Developed a foundation in programming, data structures,
+                    algorithms and software systems through academic projects
+                    and coursework.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="skill-strip reveal">
+            <div>
+              <h3>Technical toolkit</h3>
+              <p>Languages, frameworks and environments I work with.</p>
+            </div>
+            <div class="skill-groups">
+              <div>
+                <span class="mono">Languages</span>
+                <p>Python · C++ · Java · C · JavaScript · TypeScript · SQL</p>
+              </div>
+              <div>
+                <span class="mono">Research & ML</span>
+                <p>PyTorch · OpenCV · NumPy · OCR / HTR · CTC · Transformers</p>
+              </div>
+              <div>
+                <span class="mono">Engineering</span>
+                <p>Linux · Git · HPC / Slurm · Node.js · React</p>
+              </div>
+              <div>
+                <span class="mono">Spoken languages</span>
+                <p>Arabic (native) · Hebrew & English (fluent)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="contact-section" id="contact">
+        <div class="shell contact-inner reveal">
+          <div class="section-label">
+            <span class="section-mark"></span> Contact
+          </div>
+          <div class="contact-main">
+            <div>
+              <h2>Let's connect<span class="accent">.</span></h2>
+              <p>
+                I'm interested in software engineering, computer vision, machine
+                learning and research opportunities.
+              </p>
+            </div>
+            <a
+              class="contact-arrow"
+              href="mailto:marwansakas.2000@gmail.com"
+              aria-label="Email Marwan Sakas"
+              >↗</a
+            >
+          </div>
+          <div class="contact-links">
+            <a href="mailto:marwansakas.2000@gmail.com"
+              >marwansakas.2000@gmail.com <span aria-hidden="true">↗</span></a
+            ><a
+              href="https://github.com/marwansakas"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub <span aria-hidden="true">↗</span></a
+            ><a
+              href="https://www.linkedin.com/in/marwan-sakas-6457b6225/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <div class="shell footer-bottom mono">
+          <span>© <span id="current-year">2026</span> Marwan Sakas</span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
